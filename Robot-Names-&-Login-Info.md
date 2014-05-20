@@ -1,0 +1,89 @@
+# Deckard
+User: cohrint
+
+Computer Name: deckard
+
+Password: unicorn
+
+Status: **Activated**
+
+# Roy
+User: cohrint
+
+Computer Name: roy
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Leon
+User: cohrint
+
+Computer Name: leon
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Pris
+User: cohrint
+
+Computer Name: pris
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Rachel
+User: cohrint
+
+Computer Name: rachel
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Zhora
+User: cohrint
+
+Computer Name: Zhora
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Mary
+User: cohrint
+
+Computer Name: mary
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Hodge
+User: cohrint
+
+Computer Name: hodge
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Kaiser
+User: cohrint
+
+Computer Name: kaiser
+
+Password: unicorn
+
+Status: **Not Yet Activated**
+
+# Bear
+User: cohrint
+
+Computer Name: bear
+
+Password: unicorn
+
+Status: **Not Yet Activated**
