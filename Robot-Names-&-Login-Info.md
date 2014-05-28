@@ -7,6 +7,8 @@ Password: unicorn
 
 Status: **Activated**
 
+Internal IP Address: 192.168.20.21
+
 # Roy
 User: cohrint
 
