@@ -7,7 +7,7 @@ Ensure the following ROS nodes are launched:
     rosrun mjpeg_server mjpeg_server
     roslaunch rosbridge_server rosbridge_websocket.launch
     
-## Launching the camera
+## Launching the map
 
 Ensure the following ROS nodes are launched:
 
