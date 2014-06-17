@@ -12,7 +12,16 @@ Ensure the following ROS nodes are launched:
 Ensure the following ROS nodes are launched:
 
     roscore
-    rosrun map_server map_server /opt/ros/groovy/share/rail_maps/maps/ilab.pgm 0.05
+    rosrun map_server map_server /opt/ros/hydro/share/rail_maps/maps/ilab.pgm 0.05
     roslaunch rosbridge_server rosbridge_websocket.launch
 
 Note that the map can be arbitrarily set to another one.
+
+## Launching the Control
+
+Ensure the following ROS nodes are launched:
+
+    roscore
+    rosrun cops_and_robots cmd_listener.py
+
+And visit [the interface page](http://www.nckswt.com/main/projects/robotwebtools/interface.php).
