@@ -24,6 +24,6 @@ Ensure the following ROS nodes are launched:
 
     roscore
     roslaunch rosbridge_server rosbridge_websocket.launch
-    rosrun cops_and_robots cmd_listener.py
+    rosrun cops_and_robots websocket_interface.py
 
 And visit [the interface page](http://www.nckswt.com/main/projects/robotwebtools/interface.php).
