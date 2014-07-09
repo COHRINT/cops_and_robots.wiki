@@ -1,11 +1,11 @@
-Steps to get a new robot up and running with the system. This assumes the robot is controlled by an ARM-based Hard Float microcontroller.
+Steps to get a new robot up and running with the system. This assumes the robot is controlled by an ARM-based Hard Float microcontroller (specifically the Odroid U3).
 
 # Hardware
 1. Plug in serial adapter from microcontroller to iRobot base serial port
-2. Plug in microcontroller to iRobot base power supply
+2. Plug in Odroid U3 to iRobot base power supply
 
 # Software
-1. Use Ubuntu 13.10 (Saucy Salamander)
+1. Use a fresh image of [XUbuntu 13.10 (Saucy Salamander)](http://odroid.in/ubuntu-u2-u3/)
 2. Configure the user to be **cohrint**, the hostname to be the robot's name, and the password to be **unicorn**
 3. [Set up SSH keys](http://www.linuxproblem.org/art_9.html)
 4. [Install ROS Hydro (the UbuntuARM version)](http://wiki.ros.org/hydro/Installation/UbuntuARM)
