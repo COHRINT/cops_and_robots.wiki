@@ -9,12 +9,21 @@ Steps to get a new robot up and running with the system. This assumes the robot 
 2. Configure the user to be **cohrint**, the hostname to be the robot's name, and the password to be **unicorn**
 3. [Set up SSH keys](http://www.linuxproblem.org/art_9.html)
 4. [Install ROS Hydro (the UbuntuARM version)](http://wiki.ros.org/hydro/Installation/UbuntuARM) and basic ROS packages (after installing all the ROS basics, such as **rosinstall**):
-  1. `sudo apt-get install ros-hydro-navigation`
-  2. `sudo apt-get install ros-hydro-pcl-ros`
-  3. `sudo apt-get install ros-hydro-turtlebot` **NOTE THAT THIS DOESN'T WORK YET**
-  4. `sudo apt-get install ros-hydro-rosbridge-suite`
-  5. `sudo apt-get install ros-hydro-mjpeg-server`
-  5. `sudo apt-get install ros-hydro-map-server`
+```
+sudo apt-get install ros-hydro-navigation
+sudo apt-get install ros-hydro-pcl-ros
+sudo apt-get install ros-hydro-turtlebot **NOTE THAT THIS DOESN'T WORK YET**
+sudo apt-get install ros-hydro-rosbridge-suite
+sudo apt-get install ros-hydro-mjpeg-server
+sudo apt-get install ros-hydro-map-server
+```
 5. Create a [ROS workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) as `/home/cohrint/ros_ws` (and a '/home/cohrint/rosbuild_ws' if planning on using [rosbuild as well as catkin packages](http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin)).
-6. Clone and build all relevant ROS packages:
+6. (Optional) Load your new workspace properties automatically:
+```
+echo "source ~/ros_ws/devel/setup.bash" > ~/.bashrc
+source ~/.bashrc
+```
+7. Clone and build all relevant ROS packages:
   1. [cops_and_robots](https://github.com/COHRINT/cops_and_robots)
+
+NEED TO ADD GETCH MANUALLY - FIX THIS!
