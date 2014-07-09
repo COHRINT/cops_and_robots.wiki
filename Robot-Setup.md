@@ -16,6 +16,7 @@ sudo apt-get install ros-hydro-turtlebot **NOTE THAT THIS DOESN'T WORK YET**
 sudo apt-get install ros-hydro-rosbridge-suite
 sudo apt-get install ros-hydro-mjpeg-server
 sudo apt-get install ros-hydro-map-server
+sudo apt-get install ros-hydro-openni-launch
 ```
 5. Create a [ROS workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) as `/home/cohrint/ros_ws` (and a '/home/cohrint/rosbuild_ws' if planning on using [rosbuild as well as catkin packages](http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin)).
 6. (Optional) Load your new workspace properties automatically:
