@@ -6,7 +6,7 @@ Steps to get a new robot up and running with the system. This assumes the robot 
 3. On first boot, plug Odroid U3 into the router via ethernet cable for wifi configuration
 
 # Software
-1. Use a fresh image of [LUbuntu 13.05 for Odroid U2](http://odroid.in/ubuntu-server-13.05/)
+1. Use a fresh image of [XUbuntu 13.04 for Odroid](http://forum.odroid.com/viewtopic.php?f=8&t=1193)
 2. Set up wireless access [in the same way you would for a Raspberry Pi](https://databoyz.wordpress.com/tag/how-to-setup-network-and-wpa_supplicant-conf-file-on-raspberry-pi/)
 3. Configure the user to be **cohrint**, the hostname to be the robot's name, and the password to be **unicorn**
 4. [Set up SSH keys](http://www.linuxproblem.org/art_9.html)
