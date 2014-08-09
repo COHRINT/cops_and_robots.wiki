@@ -2,7 +2,7 @@ Steps to get a new robot up and running with the system. This assumes the robot 
 
 # Hardware
 1. Plug in Odroid U3 to iRobot base power supply
-2. Attach USB wifi dongle
+2. Attach USB wifi dongle to the **topmost horizontal USB port**
 3. On first boot, plug Odroid U3 into the router via ethernet cable for wifi configuration
 
 # Software
