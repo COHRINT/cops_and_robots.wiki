@@ -8,7 +8,12 @@ Steps to get a new robot up and running with the system. This assumes the robot 
 # Software
 1. Use a fresh image of [XUbuntu 13.04 for Odroid](http://forum.odroid.com/viewtopic.php?f=8&t=1193)
 2. Set up wireless access [in the same way you would for a Raspberry Pi](https://databoyz.wordpress.com/tag/how-to-setup-network-and-wpa_supplicant-conf-file-on-raspberry-pi/)
-3. Configure the user to be **cohrint**, the hostname to be the robot's name, and the password to be **unicorn**
+3. Configure the user to be **cohrint**, the hostname to be the robot's name (like 'roy'), and the password to be **unicorn**
+  1. `sudo su -`
+  2. `useradd -m cohrint'
+  3. `passwd cohrint`
+  4. `nano /etc/hostname` (and change to the robot name)
+  5. `nano /etc/hosts` (and change 'odroid' to the robot name) 
 4. [Set up SSH keys](http://www.linuxproblem.org/art_9.html)
 5. Set up port forwarding from the router configuration page at 192.168.20.1
   1. Ask Nick or James for the router's password
