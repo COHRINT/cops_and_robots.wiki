@@ -16,7 +16,7 @@ Computer Name: roy
 
 Password: unicorn
 
-Status: **Not Yet Activated**
+Status: **Activated**
 
 # Leon
 User: cohrint
