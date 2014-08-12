@@ -2,8 +2,11 @@ Steps to get a new robot up and running with the system. This assumes the robot 
 
 # Virtual Machine
 This is an Ubuntu 12.04 LTS VirtualBox image running ROS Hydro. Turtlebot modules have been installed and the system is configured to work as the base-station for controlling robots within the RECUV-VICON network infrastructure. Based off of [Nootrix's ROS Hydro VM](http://nootrix.com/2014/04/virtualized-ros-hydro/)
+
 User: cohrint
+
 Password: unicorn
+
 Hostname: orion
 (Image forthcoming)
 
