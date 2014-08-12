@@ -1,5 +1,9 @@
 Steps to get a new robot up and running with the system. This assumes the robot is controlled by an ARM-based Hard Float microcontroller (specifically the Odroid U3).
 
+# Virtual Machine
+This is an Ubuntu 12.04 LTS VirtualBox image running ROS Hydro. Turtlebot modules have been installed and the system is configured to work as the base-station for controlling robots within the RECUV-VICON network infrastructure.
+(Image forthcoming)
+
 # Hardware
 1. Plug in Odroid U3 to iRobot base power supply
 2. Attach USB wifi dongle to the **topmost horizontal USB port**
