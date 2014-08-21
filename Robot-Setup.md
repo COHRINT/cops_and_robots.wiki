@@ -38,7 +38,7 @@ Hostname: orion
   5. `sudo apt-get install ros-hydro-mjpeg-server`
   6. `sudo apt-get install ros-hydro-map-server`
   7. `sudo apt-get install ros-hydro-openni-launch`
-8. Create a [ROS workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) as `/home/cohrint/ros_ws` (and a '/home/cohrint/rosbuild_ws' if planning on using [rosbuild as well as catkin packages](http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin)).
+8. Create a [ROS workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) as `/home/cohrint/catkin_ws` (and a '/home/cohrint/rosbuild_ws' if planning on using [rosbuild as well as catkin packages](http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin)).
 9. (Optional) Load your new workspace properties automatically:
   1. `echo "source ~/ros_ws/devel/setup.bash" > ~/.bashrc`
   2. `source ~/.bashrc`
