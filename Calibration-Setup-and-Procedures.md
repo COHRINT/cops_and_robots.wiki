@@ -3,7 +3,7 @@
 2. Run `roslaunch cops_and_robots calibration_track.launch` on Deckard, Roy and Mary
 3. Run `roslaunch cops_and_robots calibration_world.launch` on Orion
 4. Open a new browser tab at http://recuv.colorado.edu/~sweet/cohrint/?q=projects/cops-and-robots/interface and sign in
-4. a. If no calibration profile is associated with your user profile (or if you want to re-calibrate) press the "Calibrate" button inside the codebook block.
+  1. If no calibration profile is associated with your user profile (or if you want to re-calibrate) press the "Calibrate" button inside the codebook block.
 5. Place Deckard, target robots, walls and objects in relation to their map outlines
 6. Once placed, hit the play button to begin calibration
 
