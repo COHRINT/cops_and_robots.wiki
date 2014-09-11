@@ -11,23 +11,23 @@
 1. Deckard begins its pre-defined track around the environment, catching several glimpses of dynamic targets, walls, and static objects
 2. User can provide codebook input at any time. The codebook is initially fixed with a list of predefined terms:
   * nouns:
-  * * wall + classifier
-  * * target + classifier
-  * * object + classifier
+    * wall + classifier
+    * target + classifier
+    * object + classifier
   * negativity:
-  * * is
-  * * is not
+    * is
+    * is not
   * descriptor:
-  * * heading
-  * * moving
-  * * near
-  * * next to
-  * * far from
+    * heading
+    * moving
+    * near
+    * next to
+    * far from
   * qualifier:
-  * * N/E/S/W
-  * * quickly + N/E/S/W
-  * * slowly + N/E/S/W
-  * * [noun]
+    * N/E/S/W
+    * quickly + N/E/S/W
+    * slowly + N/E/S/W
+    * [noun]
 
 #Classification Process
 Note that, initially, the human sensor will be calibrated with static targets and position measurements only, then compared to previously established human calibrations.
