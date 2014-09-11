@@ -10,20 +10,23 @@
 # Data-gathering Process
 1. Deckard begins its pre-defined track around the environment, catching several glimpses of dynamic targets, walls, and static objects
 2. User can provide codebook input at any time. The codebook is initially fixed with a list of predefined terms:
-  * nouns:
+  * nouns (e.g. the blue robot)
     * wall + classifier
     * target + classifier
     * object + classifier
-  * negativity:
+  * temporality
     * is
-    * is not
-  * descriptor:
+    * was
+  * negativity
+    * [blank]
+    * not
+  * descriptor (e.g next to)
     * heading
     * moving
     * near
     * next to
     * far from
-  * qualifier:
+  * qualifier (e.g. the red wall)
     * N/E/S/W
     * quickly + N/E/S/W
     * slowly + N/E/S/W
