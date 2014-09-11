@@ -36,9 +36,9 @@
 Note that, initially, the human sensor will be calibrated with static targets and position measurements only, then compared to previously established human calibrations.
 
 1. Throughout the data-gathering phase, `rosbag` is running, capturing all timestamped ROS messages. This includes:
-* Codebook-based user input
-* Positions and velocities of Deckard, targets, walls and objects
-* RGB camera data
+  * Codebook-based user input
+  * Positions and velocities of Deckard, targets, walls and objects
+  * RGB camera data
 2. Once the data-gathering phase is over, load the generated bag file into `roslaunch cops_and_robots calibration_classify.launch` on Orion
 3. `calibration_classify.launch` will generate a multimodal softmax distribution that models your codebook inputs. This calibration profile linked to your Drupal profile and stored on the RECUV server.
 4. Now you can give sensory input to Deckard. Happy hunting!
