@@ -17,6 +17,7 @@
   * temporality
     * is
     * was
+    * will be
   * negativity
     * [blank]
     * not
