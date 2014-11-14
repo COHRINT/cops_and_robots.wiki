@@ -1,4 +1,10 @@
-# Deckard
+# Groundstation
+1. Connect to CU VPN, CU Wireless or RECUV-Vicon
+2. If connected to CU VPN or Wireless: `ssh root@fleming.recuv.org`
+3. `ssh USERNAME@cohrint`
+
+# Robots
+## Deckard
 User: cohrint
 
 Computer Name: deckard
@@ -9,7 +15,7 @@ Status: **Activated**
 
 Internal IP Address: 192.168.20.21
 
-# Roy
+## Roy
 User: cohrint
 
 Computer Name: roy
@@ -18,7 +24,7 @@ Password: unicorn
 
 Status: **Activated**
 
-# Leon
+## Leon
 User: cohrint
 
 Computer Name: leon
@@ -27,7 +33,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Pris
+## Pris
 User: cohrint
 
 Computer Name: pris
@@ -36,7 +42,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Rachel
+## Rachel
 User: cohrint
 
 Computer Name: rachel
@@ -45,7 +51,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Zhora
+## Zhora
 User: cohrint
 
 Computer Name: Zhora
@@ -54,7 +60,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Mary
+## Mary
 User: cohrint
 
 Computer Name: mary
@@ -63,7 +69,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Hodge
+## Hodge
 User: cohrint
 
 Computer Name: hodge
@@ -72,7 +78,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Kaiser
+## Kaiser
 User: cohrint
 
 Computer Name: kaiser
@@ -81,7 +87,7 @@ Password: unicorn
 
 Status: **Not Yet Activated**
 
-# Bear
+## Bear
 User: cohrint
 
 Computer Name: bear
