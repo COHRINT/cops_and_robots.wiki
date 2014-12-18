@@ -1,5 +1,5 @@
 #Block-level Design
-![System Block Diagram](https://lh3.googleusercontent.com/Ptc8nJpxLwW7-sC6PdVO0DhWV2dnNLKyzGssW_BCD-mWwjghrmc7z-l9rpD8wAIj6D7Z3FeBbps=w2560-h1316)
+![System Block Diagram](https://lh4.googleusercontent.com/F5u4iuKrhqT4UFjsoHAIOu2svX-uC5vLTx4Aa1UU6qtn3jAKXJ7GnxMjt1_Oh43tCejQPEvNOV0=w2560-h1316)
 
 ## Hardware (Vicon)
 If the physical robots are selected, an experimental field of real-world objects should be set up.
