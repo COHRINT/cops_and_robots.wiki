@@ -45,3 +45,6 @@ Hostname: orion
 10. Clone and build all relevant ROS packages:
   1. [cops_and_robots](https://github.com/COHRINT/cops_and_robots)
   2. Download all dependencies associated with the cops_and_robots package
+11. Use Vicon data:
+  1. Vicon -> Ros Topics (https://github.com/ethz-asl/vicon_bridge)
+  2. Ros Topics -> Gazebo (https://github.com/kdhansen/aau_gazebo_vicon)
