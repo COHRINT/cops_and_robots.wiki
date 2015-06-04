@@ -29,6 +29,7 @@ Then, while in the YOURPATH/ros-drivers/vicon_bridge/vicon_sdk/vicon_datastream_
 Run ./vicontest.ex to test for data.
 
 ## ROS using vicon_bridge package
+clone https://github.com/ethz-asl/vicon_bridge.git into your ROS workspace
 
 Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.191:801). In terminal do 
 
