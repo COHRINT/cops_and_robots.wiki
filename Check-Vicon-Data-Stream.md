@@ -30,4 +30,6 @@ Run ./vicontest.ex to test for data.
 
 ## ROS using vicon_bridge package
 
-Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.191:801). In terminal do roslaunch vicon_bridge vicon.launch
+Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.191:801). In terminal do 
+
+    roslaunch vicon_bridge vicon.launch
