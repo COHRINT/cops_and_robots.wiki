@@ -8,6 +8,22 @@ Command for compiling Vicon's SDK on OS X Mavericks. Don't forget the library in
 
 ### Linux
 Grab the [Datastream SDK](https://github.com/ethz-asl/ros-drivers/tree/master/vicon_bridge/vicon_sdk).
+Clone to computer and modify the header of  Path/ros-drivers/vicon_bridge/vicon_sdk/vicon_datastream_SDK_1.2.59611_x64/ViconDataStreamSDK_CPPTest.cpp by removing 
+
+    #include <Vicon.../Client.h>
+
+and adding
+    
+    #include "Client.h"
+    #include <unistd.h>
+
+Change line 104 to read:
+
+    std::string HostName = "192.168.20.191:801";
+
+Then, while in the Path/ros-drivers/vicon_bridge/vicon_sdk/vicon_datastream_SDK_1.2.59611_x64/ folder:
 
     cp libViconDataStreamSDK_CPP.so /usr/lib/
     g++ ViconDataStreamSDK_CPPTest.cpp -L . -lViconDataStreamSDK_CPP -o vicontest.ex
+
+Run ./vicontest.ex to test for data.
