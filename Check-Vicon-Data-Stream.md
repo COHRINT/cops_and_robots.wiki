@@ -27,3 +27,7 @@ Then, while in the YOURPATH/ros-drivers/vicon_bridge/vicon_sdk/vicon_datastream_
     g++ ViconDataStreamSDK_CPPTest.cpp -L . -lViconDataStreamSDK_CPP -o vicontest.ex
 
 Run ./vicontest.ex to test for data.
+
+## ROS using vicon_bridge package
+
+Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.191:801). In terminal do roslaunch vicon_bridge vicon.launch
