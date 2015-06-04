@@ -1,3 +1,41 @@
+## Turtlebot Teleop Setup
+Full Tutorial:
+http://wiki.ros.org/Robots/TurtleBot?distro=indigo
+
+Make sure all of the setup has been completed
+
+Matt’s setup:
+In ~/catkin_ws/devel/setup.bash
+
+    # Export the turtlebot variables
+    export TURTLEBOT_BASE=create
+    export TURTLEBOT_STACKS=circles
+    export TURTLEBOT_3D_SENSOR=kinect
+    export TURTLEBOT_SERIAL_PORT=/dev/ttyUSB0
+
+In bash.rc
+
+    # Turtlebot Master
+    turtlebot_master () {
+        export ROS_HOSTNAME=192.168.20.20
+        export ROS_MASTER_URI=http://192.168.20.91:11311
+    }
+
+
+Once the turtlebot has been turned on
+
+1. SSH to odroid@deckard (password hint: horned)
+1. roslaunch turtlebot_bringup minimal.launch --screen (or others, tab complete) 
+1. Open a new terminal window
+1. turtlebot_master
+1. roslaunch turtlebot_teleop keyboard_teleop.launch
+
+Extras
+
+1. Use turtlebot_rviz_launchers view_robot.launch
+1. Use turtbebot_bringup 3dsensor.launch
+
+
 ## Launching the camera
 
 Ensure the following ROS nodes are launched:
