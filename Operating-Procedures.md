@@ -35,6 +35,9 @@ Extras
 1. Use turtlebot_rviz_launchers view_robot.launch
 1. Use turtbebot_bringup 3dsensor.launch
 
+## Vicon Tracking
+Using https://github.com/ethz-asl/vicon_bridge and https://github.com/kdhansen/aau_gazebo_vicon
+
 
 ## Launching the camera
 
