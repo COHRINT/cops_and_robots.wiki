@@ -36,14 +36,14 @@ Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.1
     roslaunch vicon_bridge vicon.launch
 
 
-### Vicon Odometry
+## Vicon Odometry
 Follow the steps in this tutorial to set up a rosbuild workspace:  
 http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#rosbuild_workspace_on_top_of_catkin_workspace  
 Then follow the steps in  http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#Getting_rosbuild_Package_Sources  
 using this git:  https://github.com/kartikmohta/vicon.git
 
-make sure .bashrc has the folloiwng line: export ROS_PACKAGE_PATH=/home/matt/catkin_ws/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/matt/rosbuild_ws/vicon/ros
+make sure .bashrc has the following line: export ROS_PACKAGE_PATH=/home/user/catkin_ws/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/user/rosbuild_ws/vicon/ros
 
-In the vicon/ros/vicon/src/vicon.cpp file, change the line with the address 'alkaline' to '192.168.20.191:801'
+In the /home/user/rosbuild_ws/vicon/ros/vicon/src/vicon.cpp file, change the line with the address 'alkaline' to '192.168.20.191:801'.
 
-Run both the vicon node and the odom node to get odom data.
+Run both the vicon node and the vicon_odom node to get odometry data. Remember to pass the model name argument to the vicon_odom node.
