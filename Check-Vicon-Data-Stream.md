@@ -46,4 +46,5 @@ make sure .bashrc has the following line: export ROS_PACKAGE_PATH=/home/user/cat
 
 In the /home/user/rosbuild_ws/vicon/ros/vicon/src/vicon.cpp file, change the line with the address 'alkaline' to '192.168.20.191:801'.
 
+To test:
 Run both the vicon node and the vicon_odom node to get odometry data. Remember to pass the model name argument to the vicon_odom node.
