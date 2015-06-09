@@ -40,7 +40,7 @@ If you are using Vicon Odometry as well, you will need to rename the vicon_bridg
 Follow the steps in this tutorial to set up a rosbuild workspace:  
 http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#rosbuild_workspace_on_top_of_catkin_workspace  
 Then follow the steps in  http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#Getting_rosbuild_Package_Sources  
-using this git:  https://github.com/kartikmohta/vicon.git
+using this git:  https://github.com/kartikmohta/vicon.git. Instead of naming it gmapping, call it vicon.
 
 make sure .bashrc has the following line: export ROS_PACKAGE_PATH=/home/user/catkin_ws/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/user/rosbuild_ws/vicon/ros
 
