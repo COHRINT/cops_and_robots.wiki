@@ -4,6 +4,7 @@ Issue running gazebo5 with Jade: https://github.com/ros-simulation/gazebo_ros_pk
 ssh into turtlebot
 
 On Turtlebot:  
+
     (1) sudo ntpdate ntp.ubuntu.com 
     (2) roslaunch turtlebot_bringup minimal.launch 
     (5) roslaunch turtlebot_navigation gmapping_demo.launch
