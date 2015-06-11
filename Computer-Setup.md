@@ -29,3 +29,33 @@ If using ROS Jade and ROS Indigo, these should be helpful functions to add into 
 
     # Set Cops and Robots virtual environment
     alias set_cnr_virtualenv="source ~/.virtualenvs/cops_and_robots/bin/activate"
+
+# Downloading and customizing Sublime Text
+1. Download [Sublime Text 3](http://www.sublimetext.com/3)
+1. Download the [Sublime Text Package Manager](https://packagecontrol.io/)
+1. Using the package manager, install the following (and any more that you'd like):
+  1. Python Auto-Complete
+  1. Python Breakpoints
+  1. Python Flake8 Lint
+  1. SidebarEnhancements
+  1. SublimeCodeIntel
+  1. TodoReview
+  1. Virtualenv
+1. Create a [project](http://www.joshuawinn.com/understanding-projects-in-sublime-text-saving-switching-etc/) for your cops and robots code
+1. Edit your project settings to make sure your builds work (**include your own custom paths!**):
+
+    "settings":
+    {
+        "python_interpreter": "/home/nick/.virtualenvs/cops_and_robots/bin/python"
+    },
+    "virtualenv": "/Users/nick/.virtualenvs/cops_and_robots",
+    "build_systems": [
+    {
+        "name": "Cops and Robots Virtual Environment",
+        "shell_cmd": "/Users/nick/.virtualenvs/cops_and_robots/bin/python $file"
+    },
+    {
+    "name": "Cops and Robots Virtual Environment -- Main",
+    "shell_cmd": "/Users/nick/.virtualenvs/cops_and_robots/bin/python /Users/nick/Dropbox/Syncs/Code/Github/cops_and_robots/src/cops_and_robots/main.py"
+    }
+    ]
