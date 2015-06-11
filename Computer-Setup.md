@@ -44,6 +44,8 @@ If using ROS Jade and ROS Indigo, these should be helpful functions to add into 
 1. Create a [project](http://www.joshuawinn.com/understanding-projects-in-sublime-text-saving-switching-etc/) for your cops and robots code
 1. Edit your project settings to make sure your builds work (**include your own custom paths!**):
 
+In a .sublime-project file:
+
     "settings":
     {
         "python_interpreter": "/home/nick/.virtualenvs/cops_and_robots/bin/python"
