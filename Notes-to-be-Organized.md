@@ -20,8 +20,10 @@ On Computer:
 
 ## Navigating with Vicon (For Nick)
 Modified file on Deckard: turtlebot_bringup/launch/includes/create/mobile_base.launch.xml  
-Changed "vo_used" to "true"
-Modified file for Vicon_odom node: vicon_odom.cpp to have working covariances. Added to cops_and_robots/.  
+Changed "vo_used" to "true" - Since its on deckard, you don't need to worry about it.
+
+Modified file for Vicon_odom node: vicon_odom.cpp to have working covariances. Be sure to do the same for yours, the file was added to cops_and_robots/.  
+
 vicon_nav needs to be pushed from deckard to git, so the map defaults to the Naked_clue_world.yaml.
 
 vicon_nav.launch was based off of amcl_demo.launch. It calls the fake localization node, which takes odometry. **Just realized that it's probably still looking for /odom, not /vo,** which we changed in the vicon_sys.launch file at the bottom. Change the line that reads:
@@ -30,7 +32,7 @@ vicon_nav.launch was based off of amcl_demo.launch. It calls the fake localizati
 to read:
 
     <remap from="base_pose_ground_truth" to="vo"/>  
-and it should work. Change it before you run it.
+and it should work. 
 
 On Turtlebot: 
 
