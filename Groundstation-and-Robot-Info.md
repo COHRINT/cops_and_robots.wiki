@@ -5,7 +5,7 @@
 
 # Robots
 ## Deckard
-User: cohrint
+User: odroid
 
 Computer Name: deckard
 
@@ -16,7 +16,7 @@ Status: **Activated**
 Internal IP Address: 192.168.20.21
 
 ## Roy
-User: cohrint
+User: odroid
 
 Computer Name: roy
 
@@ -25,7 +25,7 @@ Password: unicorn
 Status: **Activated**
 
 ## Leon
-User: cohrint
+User: odroid
 
 Computer Name: leon
 
@@ -34,7 +34,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Pris
-User: cohrint
+User: odroid
 
 Computer Name: pris
 
@@ -43,7 +43,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Rachel
-User: cohrint
+User: odroid
 
 Computer Name: rachel
 
@@ -52,7 +52,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Zhora
-User: cohrint
+User: odroid
 
 Computer Name: Zhora
 
@@ -61,7 +61,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Mary
-User: cohrint
+User: odroid
 
 Computer Name: mary
 
@@ -70,7 +70,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Hodge
-User: cohrint
+User: odroid
 
 Computer Name: hodge
 
@@ -79,7 +79,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Kaiser
-User: cohrint
+User: odroid
 
 Computer Name: kaiser
 
@@ -88,7 +88,7 @@ Password: unicorn
 Status: **Not Yet Activated**
 
 ## Bear
-User: cohrint
+User: odroid
 
 Computer Name: bear
 
