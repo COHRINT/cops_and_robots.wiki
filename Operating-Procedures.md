@@ -38,6 +38,8 @@ Extras
 ## Vicon Tracking
 Using https://github.com/ethz-asl/vicon_bridge and https://github.com/kdhansen/aau_gazebo_vicon
 
+**NEEDS MAJOR REVISION - DO NOT TRUST THE CONTENT BELOW**
+---
 
 ## Launching the camera
 
