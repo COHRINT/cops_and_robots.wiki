@@ -1,3 +1,6 @@
+**NEEDS MAJOR REVISION - DO NOT TRUST THE CONTENT BELOW**
+---
+
 Inspired from [Space Concordia's Wiki](http://wiki.spaceconcordia.ca/home/consat-1/subsystems/software/coding-conventions).
 
 
