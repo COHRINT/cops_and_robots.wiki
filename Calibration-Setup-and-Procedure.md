@@ -1,3 +1,4 @@
+> **NEEDS MAJOR REVISION - DO NOT TRUST THE CONTENT BELOW**
 # Environment Setup
 1. Turn on and calibrate the Vicon system
 2. Run `roslaunch cops_and_robots calibration_track.launch` on Deckard, Roy and Mary
