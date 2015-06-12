@@ -4,7 +4,7 @@ A [virtual environment](https://virtualenv.pypa.io/en/latest/) sandboxes your Py
     pip install virtualenv
     mkdir ~/.virtualenvs # or whatever you'd like to name your folder
     cd ~/.virtualenvs
-    virtualenv cops_and_robots # or whatever you'd like to name your environment
+    virtualenv --no-site-packages cops_and_robots # or whatever you'd like to name your environment
     source cops_and_robots/bin/activate
 
 # Preparing your bash profile
