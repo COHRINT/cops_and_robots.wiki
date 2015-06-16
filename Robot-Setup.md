@@ -31,7 +31,7 @@ Hostname: orion
      Note: If the device is already listed you must delete it and add the device again.
   3. Go to `Network > Firewall > Port Forwards` and set add a port forward (preferably from 909*) to 9090
 6. Raring packages may no longer be supported. You may have to [update your sources list](http://talk.radxa.com/topic/313/solved-issue-with-ports-ubuntu-com#1581)
-7. [Install ROS Hydro (the UbuntuARM version)](http://wiki.ros.org/indigo/Installation/UbuntuARM) and basic ROS packages (after installing all the ROS basics, such as **rosinstall**):
+7. [Install ROS Indigo (the UbuntuARM version)](http://wiki.ros.org/indigo/Installation/UbuntuARM) and basic ROS packages (after installing all the ROS basics, such as **rosinstall**):
   1. `sudo apt-get install ros-indigo-navigation`
   2. `sudo apt-get install ros-indigo-pcl-ros`
   3. `sudo apt-get install ros-indigo-turtlebot` **NOTE THAT THIS DOESN'T WORK YET**
