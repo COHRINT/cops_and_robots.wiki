@@ -27,7 +27,8 @@ Hostname: orion
 4. [Set up SSH keys](http://www.linuxproblem.org/art_9.html)
 5. Set up port forwarding from the router configuration page at 192.168.20.1
   1. Ask Nick or James for the router's password
-  2. Go to `Network > DHCP and DNS` then and add a static IP (preferably at 192.168.20.2*)
+  2. Go to `Network > DHCP and DNS` then and add a custom static IP (preferably at 192.168.20.2*)
+     Note: If the device is already listed you must delete it and add the device again.
   3. Go to `Network > Firewall > Port Forwards` and set add a port forward (preferably from 909*) to 9090
 6. Raring packages may no longer be supported. You may have to [update your sources list](http://talk.radxa.com/topic/313/solved-issue-with-ports-ubuntu-com#1581)
 7. [Install ROS Hydro (the UbuntuARM version)](http://wiki.ros.org/indigo/Installation/UbuntuARM) and basic ROS packages (after installing all the ROS basics, such as **rosinstall**):
