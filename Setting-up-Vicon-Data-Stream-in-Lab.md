@@ -37,6 +37,7 @@ Edit the vicon_bridge/launch/vicon.launch to have the correct port (192.168.20.1
 
 If you are using Vicon Odometry as well, you will need to rename the vicon_bridge node, which can be done in the launch file.
 ## Vicon Odometry
+**Now majorly changed, will push a catkin_ws version soon**
 Follow the steps in this tutorial to set up a rosbuild workspace:  
 http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#rosbuild_workspace_on_top_of_catkin_workspace  
 Then follow the steps in  http://wiki.ros.org/catkin/Tutorials/using_rosbuild_with_catkin#Getting_rosbuild_Package_Sources  
