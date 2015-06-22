@@ -1,4 +1,5 @@
 **This is not final, be careful-**  
+    
 **Todo:**
 * See if time errors return. 
 * Adjust obstacle avoidance parameters 
@@ -6,12 +7,14 @@
 * Adjust vicon cameras so there are no deadzones  
 * Organize all of the packages and files that we have modified so that they are easily used on a new computer (especially the files in the turtlebot_bringup and turtlebot_navigation packages)
 
+**Steps:**  
+
 ssh into deckard  
 Before anything else, run: 
 
     sudo ntpdate ntp.ubuntu.com
 
-on both computers to make sure the times are synced.
+on both Deckard and the host computer to make sure the times are synced.
 
 On Deckard: 
 
