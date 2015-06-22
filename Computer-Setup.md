@@ -20,11 +20,11 @@ If using ROS Jade and ROS Indigo, these should be helpful functions to add into 
         source ~/catkin_indigo/devel/setup.bash
     }
     
-    set_turtlebot_master () {
+    set_deckard_master () {                                   # Create a seperate function for each robot
         source /opt/ros/indigo/setup.bash
         source ~/catkin_indigo/devel/setup.bash
-        export ROS_MASTER_URI=http://192.168.20.91:11311
-        export ROS_HOSTNAME=192.168.20.29
+        export ROS_MASTER_URI=http://192.168.20.121:11311     # 121 for deckard, 122 for roy, etc
+        export ROS_HOSTNAME=192.168.20.110                    # The computer's address
     }
 
     # Set Cops and Robots virtual environment
