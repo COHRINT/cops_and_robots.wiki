@@ -14,7 +14,9 @@ Before anything else, run:
 
     sudo ntpdate ntp.ubuntu.com
 
-on both Deckard and the host computer to make sure the times are synced.
+on both Deckard and the host computer to make sure the times are synced.  
+Make sure vicon_nav.launch has the correct robot name at the top and in the tf_remap node
+
 
 On Deckard: 
 
