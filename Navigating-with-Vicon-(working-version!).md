@@ -2,9 +2,6 @@
     
 **Todo:**
 * See if time errors return. 
-* Adjust obstacle avoidance parameters 
-* Adjust costmap to be more defined (black, not grey walls) 
-* Adjust vicon cameras so there are no deadzones  
 * Organize all of the packages and files that we have modified so that they are easily used on a new computer (especially the files in the turtlebot_bringup and turtlebot_navigation packages)
 
 **Steps:**  
