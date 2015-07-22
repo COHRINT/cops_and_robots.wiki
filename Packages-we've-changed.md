@@ -8,7 +8,9 @@ Changed "vo_true" to "true"
 
 ####turtlebot_bringup/launch/minimal.launch
 Removed all of the rapp launch
+
 Passed arg name to robot.launch.xml
+
 Removed include of netbook.launch
 
 ####turtlebot_bringup/launch/includes/robot.launch.xml
