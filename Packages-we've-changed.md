@@ -7,11 +7,9 @@ Changed "vo_true" to "true"
 **Removed all of robot_pose_ekf**
 
 ####turtlebot_bringup/launch/minimal.launch
-Removed all of the rapp launch
-
-Passed arg name to robot.launch.xml
-
-Removed include of netbook.launch
+Removed all of the rapp launch  
+Passed arg name to robot.launch.xml  
+Removed include of netbook.launch  
 
 ####turtlebot_bringup/launch/includes/robot.launch.xml
 Added tf_prefix parameter to robot_state_publisher with robot_name
