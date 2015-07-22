@@ -10,6 +10,7 @@ Changed "vo_true" to "true"
 Removed all of the rapp launch  
 Passed arg name to robot.launch.xml  
 Removed include of netbook.launch  
+Passed all arg names from move_base.launch.xml to include robot_name 
 
 ####turtlebot_bringup/launch/includes/robot.launch.xml
 Added tf_prefix parameter to robot_state_publisher with robot_name
