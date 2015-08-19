@@ -50,7 +50,7 @@ This should display the networks available. Hit the right arrow key and edit the
 
 It should automatically connect to your network.
 
-**8. Launch the Webcam**
+## Run the Webcam
 
 On computer:  
 `roscore`
