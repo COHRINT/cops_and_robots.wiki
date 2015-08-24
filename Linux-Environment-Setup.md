@@ -68,6 +68,7 @@ Be sure to take the conda test drive.
 
 **Small Hack**  
 This adds the system python packages to the root conda environment
+
     conda develop /usr/lib/python2.7/dist-packages
 
 ### Adding github repositories
