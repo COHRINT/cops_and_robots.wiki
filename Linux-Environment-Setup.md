@@ -66,6 +66,10 @@ http://docs.continuum.io/anaconda/install
 Say yes when it asks if you want to add Anaconda to your .bashrc path. This will allow you to type "conda" in your terminal, without having to be in conda's bin folder.  
 Be sure to take the conda test drive.
 
+**Small Hack**  
+This adds the system python packages to the root conda environment
+    conda develop /usr/lib/python2.7/dist-packages
+
 ### Adding github repositories
 Create a directory to work from. Inside, clone each git repo you need. 
 To add a repo to python path, use
