@@ -90,4 +90,3 @@ For example,
     conda develop "/home/matt/code/cops_and_robots_ros/src" # For Cops and Robots experiment code
     conda develop "/home/matt/code"                         # For Cohrint Core code
 
-### Installing 
