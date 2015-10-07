@@ -26,6 +26,10 @@ Then install numpy, shapely, pandas, scipy, matplotlib, pyyaml, pyserial, pytest
 
     conda install numpy shapely pandas scipy matplotlib pyyaml pyserial pytest cvxopt pytables
     conda install -c https://conda.anaconda.org/rsignell descartes
+
+To exit a virtual environment, type:
+ 
+    source deactivate
     
 ### Adding github repositories
 Create a directory to work from. Inside, clone each git repo you need. For example, 
@@ -41,6 +45,7 @@ To add a repo to python path, use
     conda develop PATH/TO/ADD
 
 For example,     
+
     # Activate the virtual environment if your not in it already
     source activate cops_and_robots
     # Add the src folder
