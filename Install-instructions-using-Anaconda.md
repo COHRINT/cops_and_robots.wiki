@@ -42,6 +42,7 @@ Create a directory to work from. Inside, clone each git repo you need. For examp
 
 Change your git branch to the iccps branch:
 
+    cd PATH/TO/code/cops_and_robots/src
     git checkout iccps
 
 To add a repo to python path, use
