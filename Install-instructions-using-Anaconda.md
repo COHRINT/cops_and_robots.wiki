@@ -40,6 +40,10 @@ Create a directory to work from. Inside, clone each git repo you need. For examp
     git clone https://github.com/COHRINT/cops_and_robots.git
     git clone https://github.com/COHRINT/cohrint_core.git
 
+Change your git branch to the iccps branch:
+
+    git checkout iccps
+
 To add a repo to python path, use
     
     conda develop PATH/TO/ADD
