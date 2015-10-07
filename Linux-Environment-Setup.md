@@ -63,7 +63,10 @@ Whenever you make a modification to .bashrc, you must resource it, either by ope
 
 ### Installing Anaconda
 http://docs.continuum.io/anaconda/install  
-Say yes when it asks if you want to add Anaconda to your .bashrc path. This will allow you to type "conda" in your terminal, without having to be in conda's bin folder.  
+Say yes when it asks if you want to add Anaconda to your .bashrc path. This will allow you to type "conda" in your terminal, without having to be in conda's bin folder. If you didn't, or don't have permission to do it, you can add this line to your ~/.bashrc file later (use sudo nano ~/.bashrc to open it):
+
+    export PATH="/home/username/anaconda/bin:$PATH"
+
 Be sure to take the conda test drive.
 
 **Small Hack**  
