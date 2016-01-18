@@ -60,3 +60,5 @@ Indigo: http://wiki.ros.org/indigo/Installation/Ubuntu (for Turtlebot packages)
     export PS1='\u@\h: '
 
 Whenever you make a modification to .bashrc, you must resource it, either by opening a new terminal or typing 'source .bashrc'
+
+For python package install instructions, please see the [Anaconda-based install guide](https://github.com/COHRINT/Core-Tools/wiki/Installation-with-Anaconda)
