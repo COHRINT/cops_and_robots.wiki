@@ -62,8 +62,9 @@ Indigo: http://wiki.ros.org/indigo/Installation/Ubuntu (for Turtlebot packages)
 Whenever you make a modification to .bashrc, you must resource it, either by opening a new terminal or typing 'source .bashrc'
 
 ### Installing Anaconda
-http://docs.continuum.io/anaconda/install  
-Say yes when it asks if you want to add Anaconda to your .bashrc path. This will allow you to type "conda" in your terminal, without having to be in conda's bin folder. If you didn't, or don't have permission to do it, you can add this line to your ~/.bashrc file later (use sudo nano ~/.bashrc to open it):
+Follow the instructions here: http://docs.continuum.io/anaconda/install  
+
+Say yes when it asks if you want to add Anaconda to your .bashrc path. This will allow you to type "conda" in your terminal, without having to be in conda's bin folder. If you didn't, or don't have permission to do it, [you can add this line](http://docs.continuum.io/anaconda/faq#on-os-x-or-linux-what-causes-a-conda-command-not-found-error) to your ~/.bashrc file later (use sudo nano ~/.bashrc to open it):
 
     export PATH="/home/username/anaconda/bin:$PATH"
 
