@@ -32,7 +32,7 @@ After vicon_sys.launch has been launched, you can start up the web browser.
 In first window,
 
     ssh deckard
-    sudo ntpdate ntp.ubuntu.com
+    sudo ntpdate -uv ntp.ubuntu.com
     roslaunch cops_and_robots/launch/vicon_nav.launch 
 
 In second window,
