@@ -49,3 +49,11 @@ Hostname: orion
 11. Use Vicon data:
   1. Vicon -> Ros Topics (https://github.com/ethz-asl/vicon_bridge)
   2. Ros Topics -> Gazebo (https://github.com/kdhansen/aau_gazebo_vicon)
+12. Connect the robot's clock to the central time server
+  1. Within `/etc/chrony/chrony.conf` comment out the `pool.ntp.org` servers and add the following lines:
+
+    `#Connect to tyrell-corp first`
+
+    `server 192.168.20.1 minpoll 0 maxpoll 5 maxdelay .05`
+
+    `makestep 0.1 10`
