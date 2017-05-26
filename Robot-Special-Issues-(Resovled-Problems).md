@@ -2,7 +2,7 @@
 ## Switching eMMC chips between robots
 ### SYMPTOMS
 1) Upon interfacing with the odroid via micro-hdmi to hdmi and running _$ ifconfig_ with the usb-wifi antenna connected, wlan_ appears and RX bytes is 0 and TX bytes is also 0.
-2) When the odroid receiving power, the blue light on the antenna blinks for a few seconds and then **stops blinking for more than 3 seconds**
+2) When the odroid receives power, the blue light on the antenna blinks for a few seconds and then **stops blinking for more than 3 seconds**
 ### ISSUE ITSELF 
 eMMC chips will only connect with their original antenna to the wifi router.
 For this reason, all of the antennas are marked with a D (Deckard), P (Pris), Z (Zhora) or R (Roy) for their corresponding robot's eMMC chip. The cause of this issue is unconfirmed, but speculation leads to a configuration on each eMMC chips wifi driver that specifies an exact baud rate to communicate at that uniquely corresponds to its antenna's baud rate.
