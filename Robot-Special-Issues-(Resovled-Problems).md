@@ -1,7 +1,7 @@
 # Router Connectivity
 ## Switching eMMC chips between robots
 ### SYMPTOMS
-1) Upon interfacing with the odroid via micro-hdmi to hdmi and running _$ ifconfi_ with the usb-wifi antenna connected, wlan_ appears and RX bytes is 0 and TX bytes is also 0.
+1) Upon interfacing with the odroid via micro-hdmi to hdmi and running _$ ifconfig_ with the usb-wifi antenna connected, wlan_ appears and RX bytes is 0 and TX bytes is also 0.
 2) The blue light on the antenna blinks for a few seconds upon the odroid receiving power and then **stops blinking for more than 3 seconds**
 ### ISSUE ITSELF 
 eMMC chips will only connect with their original antenna to the wifi router.
